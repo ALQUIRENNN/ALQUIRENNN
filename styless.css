@@ -1,0 +1,65 @@
+body {
+    background-color: rgb(221, 216, 211);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.header {
+    text-align: center;
+}
+
+
+
+.header_title {
+font-size: 30px; 
+width: 100%;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+color: black;
+text-align: center;
+background-color: rgb(150, 149, 150);
+
+}
+.header_subtitle {
+    color: black;
+}
+
+main {
+    border: 2px solid black;
+    text-align: center;
+}
+
+.skills {
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-size: 20px;
+}
+
+.separator {
+    width: 50%;
+    height: 3px;
+    background-color:black;
+}
+
+.article {
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-size: 16px;
+}
+
+.ed_table {
+ border-collapse: collapse;
+ width: 100%;
+}
+
+.ed_table th,
+
+.ed_table td {
+    border: 1px solid black; padding: 10px; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-size: 16px;
+}
+
+.quote {
+    font-size: 20px; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.hobbies {
+    font-size: 25px; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
